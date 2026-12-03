@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-03T13:07:38+01:00",
+ "hentet": "2026-12-03T14:08:32+01:00",
  "kilde": "https://ut.no",
  "omrader": [
   "Jotunheimen",
@@ -2312,7 +2312,7 @@
    "lat": 61.2426,
    "serviceLevel": "STAFFED",
    "senger": 51,
-   "oppdatertUtno": "2026-11-06T13:50:31.207Z",
+   "oppdatertUtno": "2026-12-03T12:18:00.200Z",
    "perioder": [
     {
      "niva": "SELF_SERVICE",
